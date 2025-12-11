@@ -1,0 +1,34 @@
+{
+    "students": [
+        {
+            "id": 1,
+            "name": "jobs",
+            "photo": "jobs.jpeg"
+        },
+        {
+            "id": 2,
+            "name": "ratan tata",
+            "photo": "ratan_tata.jpeg"
+        },
+        {
+            "id": 3,
+            "name": "tesla",
+            "photo": "tesla.jpeg"
+        },
+        {
+            "id": 4,
+            "name": "sadmona",
+            "photo": "sadmona.jpeg"
+        },
+        {
+            "id": 5,
+            "name": "areeb",
+            "photo": "areeb.jpg"
+        },
+        {
+            "id": 6,
+            "name": "fazeel",
+            "photo": "fazeel.jpg"
+        }
+    ]
+}
