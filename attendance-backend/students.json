@@ -29,6 +29,16 @@
             "id": 6,
             "name": "fazeel",
             "photo": "fazeel.jpg"
+        },
+        {
+            "id": 7,
+            "name": "air",
+            "photo": "air_7.jpg"
+        },
+        {
+            "id": 8,
+            "name": "dfv",
+            "photo": "dfv_8.jpg"
         }
     ]
 }

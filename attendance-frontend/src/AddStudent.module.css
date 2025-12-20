@@ -1,0 +1,419 @@
+/* Main Container */
+.addStudentContainer {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    padding: 40px 20px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.wrapper {
+    width: 100%;
+    max-width: 600px;
+}
+
+/* Card */
+.card {
+    background: white;
+    border-radius: 24px;
+    padding: 50px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    animation: slideUp 0.6s ease-out;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.iconBox {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    border-radius: 20px;
+    margin-bottom: 20px;
+    font-size: 40px;
+    box-shadow: 0 10px 30px rgba(240, 147, 251, 0.4);
+}
+
+.title {
+    font-size: 36px;
+    font-weight: 800;
+    color: #2d3748;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 16px;
+    color: #718096;
+}
+
+/* Form */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #4a5568;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.labelIcon {
+    font-size: 18px;
+}
+
+.input {
+    padding: 15px 20px;
+    font-size: 16px;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    outline: none;
+    transition: all 0.3s ease;
+    background: white;
+}
+
+.input:focus {
+    border-color: #f093fb;
+    box-shadow: 0 0 0 3px rgba(240, 147, 251, 0.1);
+}
+
+.input::placeholder {
+    color: #cbd5e0;
+}
+
+/* File Upload */
+.fileInputWrapper {
+    position: relative;
+    overflow: hidden;
+}
+
+.fileInput {
+    position: absolute;
+    opacity: 0;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+}
+
+.fileInputLabel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 40px 20px;
+    border: 3px dashed #e2e8f0;
+    border-radius: 12px;
+    background: #f7fafc;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.fileInputLabel:hover {
+    border-color: #f093fb;
+    background: rgba(240, 147, 251, 0.05);
+}
+
+.fileInputLabelActive {
+    border-color: #f093fb;
+    background: rgba(240, 147, 251, 0.1);
+}
+
+.uploadIcon {
+    font-size: 32px;
+}
+
+.uploadText {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.uploadTextMain {
+    font-size: 16px;
+    font-weight: 600;
+    color: #2d3748;
+}
+
+.uploadTextSub {
+    font-size: 13px;
+    color: #718096;
+}
+
+/* Preview */
+.previewContainer {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background: #f7fafc;
+    border-radius: 12px;
+}
+
+.previewImage {
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+    object-fit: cover;
+    border: 2px solid #e2e8f0;
+}
+
+.previewInfo {
+    flex: 1;
+}
+
+.previewName {
+    font-size: 14px;
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 4px;
+}
+
+.previewSize {
+    font-size: 12px;
+    color: #718096;
+}
+
+.removeBtn {
+    padding: 8px 12px;
+    background: #fee;
+    color: #e74c3c;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.removeBtn:hover {
+    background: #fdd;
+    transform: translateY(-2px);
+}
+
+/* Submit Button */
+.submitBtn {
+    padding: 18px;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 12px;
+    border: none;
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(240, 147, 251, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.submitBtn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(240, 147, 251, 0.6);
+}
+
+.submitBtn:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.submitBtn:disabled {
+    background: #e2e8f0;
+    color: #a0aec0;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.submitBtnIcon {
+    font-size: 20px;
+}
+
+/* Success Message */
+.successMessage {
+    padding: 20px;
+    background: linear-gradient(135deg, rgba(17, 153, 142, 0.1) 0%, rgba(56, 239, 125, 0.1) 100%);
+    border: 2px solid rgba(17, 153, 142, 0.3);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    animation: slideDown 0.4s ease-out;
+}
+
+.successIcon {
+    font-size: 28px;
+}
+
+.successText {
+    flex: 1;
+}
+
+.successTextMain {
+    font-size: 16px;
+    font-weight: 600;
+    color: #11998e;
+    margin-bottom: 4px;
+}
+
+.successTextSub {
+    font-size: 14px;
+    color: #4a5568;
+}
+
+/* Error Message */
+.errorMessage {
+    padding: 20px;
+    background: linear-gradient(135deg, rgba(231, 76, 60, 0.1) 0%, rgba(192, 57, 43, 0.1) 100%);
+    border: 2px solid rgba(231, 76, 60, 0.3);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    animation: shake 0.4s ease-out;
+}
+
+.errorIcon {
+    font-size: 28px;
+}
+
+.errorText {
+    font-size: 14px;
+    color: #e74c3c;
+    font-weight: 500;
+}
+
+/* Info Box */
+.infoBox {
+    margin-top: 30px;
+    padding: 20px;
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.08) 0%, rgba(118, 75, 162, 0.08) 100%);
+    border-radius: 12px;
+    border: 1px solid rgba(102, 126, 234, 0.2);
+}
+
+.infoContent {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.infoIcon {
+    font-size: 20px;
+}
+
+.infoText {
+    flex: 1;
+}
+
+.infoTitle {
+    font-size: 14px;
+    font-weight: 600;
+    color: #667eea;
+    margin-bottom: 8px;
+}
+
+.infoList {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 13px;
+    color: #4a5568;
+    line-height: 1.8;
+}
+
+/* Loading Spinner */
+.spinner {
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+/* Animations */
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes shake {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-10px);
+    }
+
+    75% {
+        transform: translateX(10px);
+    }
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .addStudentContainer {
+        padding: 20px;
+    }
+
+    .card {
+        padding: 30px 20px;
+    }
+
+    .title {
+        font-size: 28px;
+    }
+
+    .iconBox {
+        width: 60px;
+        height: 60px;
+        font-size: 30px;
+    }
+}
